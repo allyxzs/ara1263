@@ -1,0 +1,22 @@
+{
+  "contracts": [
+    {
+      "name": "Cloud hosting",
+      "counterparty": "Nimbus Ltd",
+      "monthly": 4200,
+      "renewalDays": 18,
+      "noticeDays": 30,
+      "autoRenew": true,
+      "missingClauses": 1
+    },
+    {
+      "name": "Office lease",
+      "counterparty": "Centro Imoveis",
+      "monthly": 9500,
+      "renewalDays": 210,
+      "noticeDays": 90,
+      "autoRenew": false,
+      "missingClauses": 0
+    }
+  ]
+}
