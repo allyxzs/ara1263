@@ -1,0 +1,18 @@
+[package]
+name = "ara1263"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 1263 Commercial Contract Assistant - local renewal automation, no external crates"
+license = "MIT"
+
+[lib]
+name = "ara1263"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara1263"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
